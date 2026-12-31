@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "p6_foundationpose_model.pth",
+      "run": "p6_foundationpose",
+      "sha256": "56821f02aafed385bbd8ed6dc94d13465bd3736fa50b867ef9108c6127d6b2b5",
+      "mb": 19.2
+    }
+  ]
+}
