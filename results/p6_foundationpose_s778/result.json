@@ -1,0 +1,35 @@
+{
+  "model": "p6_foundationpose_s778",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "ADD_0.1d",
+  "value": 1.0,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 04:19:31",
+  "extra": {
+    "params": 4782439,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 778,
+    "bs": 48,
+    "test_images": 512,
+    "steps": 40000,
+    "simple_reference": 0.0,
+    "median_add": 0.00540959695354104,
+    "median_rotation_error_deg": 0.8027466535568237,
+    "train_min": 39.2,
+    "peak_vram_gb": 0.99,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.14276276058889925,
+  "last10_loss": 0.025337311673676595,
+  "steps": 40000,
+  "gpu_h": 0.654,
+  "end": "2027-01-02 04:58:47"
+}
